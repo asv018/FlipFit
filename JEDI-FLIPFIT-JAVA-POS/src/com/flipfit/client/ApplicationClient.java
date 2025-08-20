@@ -11,6 +11,7 @@ public class ApplicationClient {
 
     public static void main(String[] args) {
         System.out.println("===== Welcome to FlipFit Application =====");
+        com.flipfit.dao.BootstrapData.init();
 
         while (true) {
             System.out.println("\nMain Menu:");
